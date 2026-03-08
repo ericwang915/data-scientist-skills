@@ -1,0 +1,72 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ds-skills",
+  "version": "1.0.0",
+  "description": "Structured AI workflows for better data decisions. 78 domain-specific skills and 44 chained workflows across 10 data science plugins — from data wrangling to model deployment.",
+  "owner": {
+    "name": "DS Skills Marketplace",
+    "url": "https://github.com/ds-skills"
+  },
+  "plugins": [
+    {
+      "name": "ds-data-wrangling",
+      "description": "Data cleaning, transformation, and preparation skills: missing data handling, outlier detection, feature engineering, data quality validation, and synthetic data generation.",
+      "source": "./ds-data-wrangling",
+      "category": "data-science"
+    },
+    {
+      "name": "ds-exploratory-analysis",
+      "description": "Exploratory data analysis skills: automated profiling, distributions, correlations, segment analysis, trend detection, and anomaly identification.",
+      "source": "./ds-exploratory-analysis",
+      "category": "data-science"
+    },
+    {
+      "name": "ds-visualization",
+      "description": "Data visualization skills: chart selection, distribution plots, relationship plots, dashboards, data storytelling, and publication-ready styling.",
+      "source": "./ds-visualization",
+      "category": "data-science"
+    },
+    {
+      "name": "ds-statistical-analysis",
+      "description": "Statistical analysis skills: hypothesis testing, regression, ANOVA, time series, Bayesian inference, causal inference, and survival analysis.",
+      "source": "./ds-statistical-analysis",
+      "category": "data-science"
+    },
+    {
+      "name": "ds-machine-learning",
+      "description": "Machine learning skills: model selection, classification, regression, clustering, hyperparameter tuning, evaluation, feature selection, and model interpretation.",
+      "source": "./ds-machine-learning",
+      "category": "data-science"
+    },
+    {
+      "name": "ds-deep-learning",
+      "description": "Deep learning skills: neural network design, NLP pipelines, computer vision, transfer learning, LLM applications, and training optimization.",
+      "source": "./ds-deep-learning",
+      "category": "data-science"
+    },
+    {
+      "name": "ds-mlops",
+      "description": "MLOps skills: experiment tracking, model deployment, monitoring, ML pipelines, CI/CD for ML, data versioning, and infrastructure design.",
+      "source": "./ds-mlops",
+      "category": "data-science"
+    },
+    {
+      "name": "ds-sql-databases",
+      "description": "SQL and database skills: query generation, optimization, schema design, data modeling, window functions, ETL patterns, and dbt models.",
+      "source": "./ds-sql-databases",
+      "category": "data-science"
+    },
+    {
+      "name": "ds-business-analytics",
+      "description": "Business analytics skills: A/B testing, cohort analysis, funnel analysis, KPI frameworks, customer analytics, revenue modeling, and demand forecasting.",
+      "source": "./ds-business-analytics",
+      "category": "data-science"
+    },
+    {
+      "name": "ds-toolkit",
+      "description": "Data science career and communication toolkit: resume review, portfolio projects, interview prep, report writing, presentations, and code review.",
+      "source": "./ds-toolkit",
+      "category": "data-science"
+    }
+  ]
+}

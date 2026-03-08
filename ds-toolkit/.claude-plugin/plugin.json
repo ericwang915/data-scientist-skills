@@ -1,0 +1,16 @@
+{
+  "name": "ds-toolkit",
+  "version": "1.0.0",
+  "description": "Data science career and communication toolkit: resume review, portfolio projects, interview prep, report writing, presentations, and code review.",
+  "author": {
+    "name": "DS Skills Marketplace"
+  },
+  "keywords": [
+    "data-science",
+    "career",
+    "interview",
+    "communication",
+    "portfolio"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "ds-mlops",
+  "version": "1.0.0",
+  "description": "MLOps skills: experiment tracking, model deployment, monitoring, ML pipelines, CI/CD for ML, data versioning, and infrastructure design.",
+  "author": {
+    "name": "DS Skills Marketplace"
+  },
+  "keywords": [
+    "mlops",
+    "deployment",
+    "monitoring",
+    "pipelines"
+  ],
+  "license": "MIT"
+}

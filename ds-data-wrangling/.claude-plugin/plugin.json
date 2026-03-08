@@ -1,0 +1,16 @@
+{
+    "name": "ds-data-wrangling",
+    "version": "1.0.0",
+    "description": "Data cleaning, transformation, and preparation skills: missing data handling, outlier detection, feature engineering, data quality validation, and synthetic data generation.",
+    "author": {
+        "name": "DS Skills Marketplace"
+    },
+    "keywords": [
+        "data-science",
+        "data-wrangling",
+        "data-cleaning",
+        "feature-engineering",
+        "data-quality"
+    ],
+    "license": "MIT"
+}

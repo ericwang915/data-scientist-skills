@@ -1,0 +1,16 @@
+{
+  "name": "ds-business-analytics",
+  "version": "1.0.0",
+  "description": "Business analytics skills: A/B testing, cohort analysis, funnel analysis, KPI frameworks, customer analytics, revenue modeling, and demand forecasting.",
+  "author": {
+    "name": "DS Skills Marketplace"
+  },
+  "keywords": [
+    "business-analytics",
+    "ab-testing",
+    "cohort-analysis",
+    "kpis",
+    "forecasting"
+  ],
+  "license": "MIT"
+}

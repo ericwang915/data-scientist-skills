@@ -1,0 +1,17 @@
+{
+    "name": "ds-machine-learning",
+    "version": "1.0.0",
+    "description": "Machine learning skills: model selection, classification, regression, clustering, recommendation systems (DIN, DIEN, BST, DSSM, SASRec, MMOE, PLE), hyperparameter tuning, evaluation, feature selection, and model interpretation.",
+    "author": {
+        "name": "DS Skills Marketplace"
+    },
+    "keywords": [
+        "data-science",
+        "machine-learning",
+        "classification",
+        "recommendation",
+        "xgboost",
+        "deep-ctr"
+    ],
+    "license": "MIT"
+}

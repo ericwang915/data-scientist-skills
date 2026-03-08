@@ -1,0 +1,16 @@
+{
+    "name": "ds-exploratory-analysis",
+    "version": "1.0.0",
+    "description": "Exploratory data analysis skills: automated profiling, distributions, correlations, segment analysis, trend detection, and anomaly identification.",
+    "author": {
+        "name": "DS Skills Marketplace"
+    },
+    "keywords": [
+        "data-science",
+        "eda",
+        "exploratory-analysis",
+        "data-profiling",
+        "correlation"
+    ],
+    "license": "MIT"
+}

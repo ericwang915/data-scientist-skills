@@ -1,0 +1,16 @@
+{
+    "name": "ds-statistical-analysis",
+    "version": "1.0.0",
+    "description": "Statistical analysis skills: hypothesis testing, regression, ANOVA, time series, Bayesian inference, causal inference, and survival analysis.",
+    "author": {
+        "name": "DS Skills Marketplace"
+    },
+    "keywords": [
+        "data-science",
+        "statistics",
+        "hypothesis-testing",
+        "regression",
+        "bayesian"
+    ],
+    "license": "MIT"
+}

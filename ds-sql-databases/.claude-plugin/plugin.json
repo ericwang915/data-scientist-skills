@@ -1,0 +1,16 @@
+{
+  "name": "ds-sql-databases",
+  "version": "1.0.0",
+  "description": "SQL and database skills: query generation, optimization, schema design, data modeling, window functions, ETL patterns, and dbt models.",
+  "author": {
+    "name": "DS Skills Marketplace"
+  },
+  "keywords": [
+    "sql",
+    "databases",
+    "query-optimization",
+    "dbt",
+    "etl"
+  ],
+  "license": "MIT"
+}

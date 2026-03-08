@@ -1,0 +1,16 @@
+{
+    "name": "ds-deep-learning",
+    "version": "1.0.0",
+    "description": "Deep learning skills: neural network design, NLP pipelines, computer vision, transfer learning, LLM applications, and training optimization.",
+    "author": {
+        "name": "DS Skills Marketplace"
+    },
+    "keywords": [
+        "data-science",
+        "deep-learning",
+        "nlp",
+        "computer-vision",
+        "transformers"
+    ],
+    "license": "MIT"
+}

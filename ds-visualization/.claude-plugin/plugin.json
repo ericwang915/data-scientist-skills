@@ -1,0 +1,16 @@
+{
+    "name": "ds-visualization",
+    "version": "1.0.0",
+    "description": "Data visualization skills: chart selection, distribution plots, relationship plots, dashboards, data storytelling, and publication-ready styling.",
+    "author": {
+        "name": "DS Skills Marketplace"
+    },
+    "keywords": [
+        "data-science",
+        "visualization",
+        "charts",
+        "dashboards",
+        "data-storytelling"
+    ],
+    "license": "MIT"
+}
